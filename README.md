@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="assets/akatsuki.svg" alt="Deepanshu — Akatsuki developer banner" />
+  <img width="100%" src="assets/banner.png" alt="Deepanshu — Akatsuki developer banner" />
   <a href="https://github.com/deepanshu92110-collab"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=DC143C&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Welcome+to+the+Akatsuki;Code.+Learn.+Evolve.;Build+in+silence.+Let+results+speak." alt="Animated introduction" /></a>
   <br/>
   <img src="https://komarev.com/ghpvc/?username=deepanshu92110-collab&label=SHINOBI+VISITORS&color=8b0000&style=for-the-badge" alt="Profile visitors" />
